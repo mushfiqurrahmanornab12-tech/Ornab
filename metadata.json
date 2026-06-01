@@ -1,0 +1,6 @@
+{
+  "name": "AppForge",
+  "description": "AI-powered no-code app builder. Generate full-stack, responsive mobile apps from natural language prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
